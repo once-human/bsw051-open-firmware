@@ -1,0 +1,6 @@
+== os_ctl  @ 20261103-024258
+02:43:08 connected: 00:E0:12:34:56:78 firmware v19
+02:43:09 state: RUNNING | showing: watch face | face: big numbers | brightness 255 | boot failures 0 | start on power on | clock synced
+02:43:09 speed: last frame 25.6 ms (2.0 ms of it waiting for the send), 164864 px | 0.0 fps | slowest frame since last status 79.4 ms | frames 2899 | ramp step 500 ms
+02:43:09 touch: 0x2E on SCL P0_5 SDA P1_2 | reads 47963 touches 101 | last x,y 274,239 | button presses 51 (P3_1 now 1) | crown -77 | INT P2_4 1/476 changes
+== finished. log: /home/onkar/Projects/dafit-watch/logs/20261103-024258-os_ctl.txt
