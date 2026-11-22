@@ -7,7 +7,7 @@ name="${1:-probe}"; shift
 ts=$(date +%Y%m%d-%H%M%S)
 out="logs/${ts}-${name}.txt"
 echo "== $name $* @ $ts" | tee "$out"
-"$HOME/watchenv/bin/python" -u "${name}.py" "$@" 2>&1 | tee -a "$out"
+".venv/bin/python" -u "${name}.py" "$@" 2>&1 | tee -a "$out"
 echo "== finished. log: $PWD/$out" | tee -a "$out"
 # one low warning beep = finished
 paplay /usr/share/sounds/freedesktop/stereo/dialog-warning.oga 2>/dev/null &
